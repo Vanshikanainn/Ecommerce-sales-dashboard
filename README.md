@@ -1,7 +1,6 @@
 # 🛍️ E-commerce Sales Dashboard – Power BI
 
-![E-commerce Sales Dashboard](./"C:\Users\vansh\OneDrive\Pictures\Screenshots\Screenshot 2025-11-06 133352.png"
-
+![E-commerce Sales Dashboard]
 ## 📊 Project Overview
 An interactive Power BI dashboard designed to analyze e-commerce sales performance across different regions, categories, and time periods. The dashboard provides key insights into total sales, profit, quantity sold, and average order value, helping stakeholders make data-driven business decisions.
 
